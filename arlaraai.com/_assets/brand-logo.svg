@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 82">
+<defs><path id="a" fill-rule="evenodd" d="M0 46 14 0h19l13 46H31l-2-8H16l-2 8ZM18 28h9L23 11Z"/><path id="r" fill-rule="evenodd" d="M0 46V0h23q17 0 17 15 0 10-9 14l11 17H26L17 31h-3v15ZM14 11v10h6q6 0 6-5t-6-5Z"/><g id="name" transform="translate(15 14) skewX(-14)"><use href="#a"/><use href="#r" x="47"/><path d="M90 0h14v34h16l-4 12H90Z"/><use href="#a" x="118"/><use href="#r" x="165"/><use href="#a" x="206" transform="translate(20.6) scale(.9 1)"/></g></defs>
+<g transform="translate(0 7) rotate(-4 120 40) scale(.95 1)"><use href="#name" fill="#163875" y="4" x="2"/><use href="#name" fill="white"/><path fill="white" d="M4 71Q113 57 238 73Q128 68 4 78Z"/></g></svg>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zivareachai.com/sitemap.xml

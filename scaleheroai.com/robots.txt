@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://scaleheroai.com/sitemap.xml
